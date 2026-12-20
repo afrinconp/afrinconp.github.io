@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andrés Felipe Rincón Prieto | Software, Data & AI</title>
+<meta name="description" content="Andrés Felipe Rincón Prieto, software, machine learning, data and AI engineer in Bogotá, Colombia. Explore my background and technical skills.">
+<style>
+*{box-sizing:border-box}
+:root{--mint:#77f6cc;--line:#26373e;--gray:#b4c3cd}
+body{background:#091116;color:#f3f7fa;margin:0;font:17px/1.6 system-ui,sans-serif}
+main,header,footer{width:min(1160px,89%);margin:auto}
+header,nav,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{height:86px;border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:none}a:hover,em,small,.logo span{color:var(--mint)}
+.logo{font:bold 23px monospace;letter-spacing:-1px}
+nav,.actions{font-size:15px;font-weight:550}
+.hero{position:relative;isolation:isolate;padding:84px 0 90px}
+figure{position:absolute;right:-5%;width:55%;height:88%;top:6%;margin:0;z-index:-1}
+canvas{width:100%;height:100%;display:block}
+figcaption{position:absolute;bottom:7%;right:10%;font:12px monospace;color:var(--gray)}
+figcaption:before{content:'◉';color:var(--mint);margin-right:10px}
+small{font:14px monospace;letter-spacing:1px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(48px,6vw,82px);line-height:1.04;letter-spacing:-.058em;margin:16px 0 24px}
+em{font-style:normal}
+p{color:var(--gray);max-width:66ch}
+.roles{font-size:clamp(16px,1.5vw,20px);font-weight:500;color:#d9e5ec;margin-bottom:9px}
+.actions{justify-content:flex-start;margin-top:32px}
+.button{background:var(--mint);color:#071710;border-radius:8px;padding:12px 20px;display:flex;align-items:center;gap:10px}
+.button:hover{background:white;color:#091116}
+section:not(.hero){border-top:1px solid var(--line);display:grid;grid-template-columns:28% 1fr;padding:50px 0;gap:12px}
+h2{font-size:30px;letter-spacing:-1px}
+h3{font-size:18px;margin-bottom:10px}
+#about p+p{margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}
+article{border-left:2px solid #26564f;padding-left:18px}
+article p{font-size:15px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags span{border:1px solid #2b4348;color:#c2eae1;background:#102227;padding:5px 10px;border-radius:6px;font:14px/1.55 monospace}
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:15px}
+@media(max-width:850px){
+.hero{padding:44px 0 12px}figure{position:relative;right:0;width:100%;height:clamp(220px,60vw,340px)}
+section:not(.hero){grid-template-columns:1fr;gap:22px;padding:34px 0}
+nav,.actions{gap:16px;font-size:14px}header{height:70px}
+}
+@media(max-width:580px){.grid{grid-template-columns:1fr;gap:24px}footer{align-items:flex-start;flex-direction:column}.logo{font-size:18px}.button{padding:11px 14px}nav{gap:12px;font-size:13px}h1{font-size:11.7vw}}
+</style>
+</head>
+<body id="top">
+<header><a class="logo" href="#top"><span>&lt;</span>AR<span>/&gt;</span></a>
+<nav><a href="#about">About</a><a href="#stack">Tech stack</a><a href="#learning">Learning</a></nav></header>
+<main>
+<section class="hero">
+<small>Hi 👋 I'm</small>
+<h1>Andrés Felipe<br><em>Rincón Prieto</em></h1>
+<p class="roles">Software Engineer · ML Engineer<br>Data Engineer · AI Engineer</p>
+<p>Building the future with code, data &amp; AI.</p>
+<div class="actions"><a class="button" href="https://www.linkedin.com/in/andres-felipe-rincon-prieto-845673186/"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><rect width="20" height="20" rx="3" fill="currentColor"/><circle cx="4.5" cy="4.5" r="1.6" fill="#77f6cc"/><path stroke="#77f6cc" stroke-width="3" fill="none" d="M4.5 8v9M9.5 8v9m0-5c0-4.5 6-5 6 0v5"/></svg>LinkedIn ↗</a><a href="#stack">Explore my stack ↓</a></div>
+<figure><canvas aria-hidden="true"></canvas><figcaption>Bogotá, Colombia</figcaption></figure>
+</section>
+<section id="about"><h2>About me</h2><div><p>I have a master’s in Statistics and a bachelor’s in Physics. I work across software engineering, data engineering and AI, building cloud-native applications on AWS and Azure.</p><p>I’m especially interested in large language models, AI agents and MLOps.</p></div></section>
+<section id="stack"><h2>Tech stack</h2><div class="grid">
+<article><h3>Languages</h3><p>Python · Bash · SQL</p></article>
+<article><h3>Software engineering</h3><p>Docker · Git · GitHub · Linux · FastAPI</p></article>
+<article><h3>Data engineering</h3><p>Apache Spark · PySpark · Airflow · Databricks</p></article>
+<article><h3>Databases</h3><p>PostgreSQL · MySQL · MongoDB · SQLite</p></article>
+<article><h3>Artificial intelligence &amp; ML</h3><p>Scikit-learn · PyTorch · TensorFlow · Hugging Face · LangChain · LangGraph · OpenAI · RAG · MLflow</p></article>
+<article><h3>Cloud</h3><p><em>AWS</em> · S3 · Glue · Lambda · Athena · Redshift · EMR · SageMaker</p><p><em>Azure</em> · Azure OpenAI · Azure AI Search · Azure Databricks · Azure ML</p></article>
+</div></section>
+<section id="learning"><h2>Currently learning</h2><div class="tags"><span>Kubernetes</span><span>AI agents</span><span>Distributed systems</span><span>Snowflake</span></div></section>
+</main>
+<footer><strong>Building software that scales. <em>Engineering AI that matters.</em></strong><a href="#top">Back to top ↑</a></footer>
+<script>
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+function draw(){
+const w=canvas.width=canvas.clientWidth*2,h=canvas.height=canvas.clientHeight*2;
+ctx.scale(w/600,h/480);
+const glow=ctx.createRadialGradient(320,235,0,320,235,245);
+glow.addColorStop(0,'#164845');glow.addColorStop(1,'#09111600');
+ctx.fillStyle=glow;ctx.fillRect(0,0,600,480);
+for(let i=0;i<220;i++){
+let x=(i*137.53)%590,y=(i*i*37.71)%410+28;
+ctx.fillStyle=i%5?'#81fada46':'#81fada99';ctx.fillRect(x,y,1.6,1.6)}
+const g=ctx.createLinearGradient(0,0,600,0);
+['#559cff00','#6297ff','#76ffe0','#44cdbb','#77f6cc00'].forEach((v,i)=>g.addColorStop(i/4,v));
+ctx.lineWidth=1.1;ctx.strokeStyle=g;
+for(let i=0;i<=86;i++){
+let t=i/86;ctx.beginPath();
+for(let j=0;j<=240;j++){
+let x=j*2.5,u=x-90*t;
+let peak=(a,b,c,d)=>Math.exp(-(((u-a)/b)**2+((t-c)/d)**2));
+let y=232+163*t-201*peak(290,79,.32,.32)-96*peak(124,68,.5,.28)-109*peak(407,65,.57,.25)+12*Math.sin(u/34+t*5)+7*Math.sin(u/21-t*8);
+ctx.lineTo(x,y)}
+ctx.globalAlpha=.38+.53*Math.sin(t*Math.PI);ctx.stroke()}
+}
+new ResizeObserver(draw).observe(canvas);
+</script>
+</body></html>
